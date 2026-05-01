@@ -1,0 +1,137 @@
+:root {
+    --primary: #0d47a1;
+    --primary-dark: #0b3a82;
+    --text-dark: #222;
+    --text-muted: #5f6368;
+    --border: #dfe3e8;
+    --bg-footer: #0d47a1;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+    background: #f8f9fa;
+}
+
+.navbar-custom {
+    background-color: var(--primary) !important;
+}
+
+.navbar-brand {
+    letter-spacing: 0.05em;
+}
+
+.hero-image {
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+}
+
+.section-desc,
+.section-subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.card-custom {
+    border: 0;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.card-custom .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-custom .card-body {
+    padding: 1.25rem;
+}
+
+.btn-custom {
+    background-color: #1976d2;
+    color: #fff;
+    border-radius: 6px;
+    border: none;
+}
+
+.btn-custom:hover,
+.btn-custom:focus {
+    background-color: #155fa0;
+    color: #fff;
+}
+
+.footer-custom {
+    background-color: var(--bg-footer);
+}
+
+.portfolio-card {
+    overflow: hidden;
+    border: none;
+    border-radius: 1rem;
+    background-color: #fff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.portfolio-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.gallery-wrapper {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.form-input {
+    border-color: var(--border);
+}
+
+.form-input:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 0 0.15rem rgba(25, 118, 210, 0.25);
+}
+
+.map-custom {
+    height: 400px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+@media (max-width: 991px) {
+    .hero-image {
+        height: 280px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-image {
+        height: 220px;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    .map-custom {
+        height: 300px;
+    }
+}
+
+@media (max-width: 575px) {
+    .hero-image {
+        height: 180px;
+    }
+    .section-title {
+        font-size: 1.8rem;
+    }
+    .map-custom {
+        height: 260px;
+    }
+}

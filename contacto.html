@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruta Libre - Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="index.html">Ruta Libre</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="galeria.html">Portafolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Image -->
+    <div class="container-fluid px-0">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1200&h=400&fit=crop" class="w-100 hero-image d-none d-md-block" alt="Paisaje de viaje">
+
+    <div class="container my-5">
+        <h1 class="text-center mb-1 section-title">Contacto</h1>
+        <p class="text-center mb-4 section-subtitle">Déjanos tus datos y te ayudamos a planificar tu próximo viaje.</p>
+        
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <form id="contactForm">
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control form-input" id="nombre" placeholder="Nombre">
+                        <small id="nombreError" class="text-danger"></small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="apellidos" class="form-label">Apellidos</label>
+                        <input type="text" class="form-control form-input" id="apellidos" placeholder="Apellidos">
+                        <small id="apellidosError" class="text-danger"></small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Correo electrónico</label>
+                        <input type="email" class="form-control form-input" id="email" placeholder="usuario@dominio.com">
+                        <small id="emailError" class="text-danger"></small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="telefono" class="form-label">Teléfono</label>
+                        <input type="tel" class="form-control form-input" id="telefono" placeholder="XXX XXX XXX">
+                        <small id="telefonoError" class="text-danger"></small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="comentarios" class="form-label">Comentarios</label>
+                        <textarea class="form-control form-input" id="comentarios" rows="4" placeholder="Tus comentarios..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-custom">Enviar</button>
+                </form>
+            </div>
+            <div class="col-lg-6">
+                <div id="map" class="map-custom"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-custom text-white mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5>Ruta Libre</h5>
+                    <p>Conecta con nosotros para recibir recomendaciones personalizadas y ofertas de viaje exclusivas.</p>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none text-white-50">Inicio</a></li>
+                        <li><a href="galeria.html" class="text-decoration-none text-white-50">Portafolio</a></li>
+                        <li><a href="contacto.html" class="text-decoration-none text-white-50">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
